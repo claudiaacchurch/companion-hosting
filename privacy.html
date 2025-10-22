@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Companion Wellness Privacy Policy</title>
+    <style>
+      :root {
+        font-family: "Helvetica Neue", Arial, sans-serif;
+        color: #0f172a;
+        background: #f8fafc;
+      }
+      body {
+        margin: 0;
+      }
+      header {
+        background: #6366f1;
+        color: white;
+        padding: 3rem 1.5rem;
+        text-align: center;
+      }
+      main {
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 2.5rem 1.5rem 4rem;
+        background: white;
+        box-shadow: 0 10px 32px rgba(15, 23, 42, 0.08);
+        border-radius: 24px 24px 0 0;
+        margin-top: -32px;
+      }
+      h1,
+      h2,
+      h3 {
+        font-weight: 700;
+      }
+      h2 {
+        margin-top: 2.5rem;
+        border-bottom: 2px solid #e2e8f0;
+        padding-bottom: 0.75rem;
+      }
+      p,
+      li {
+        line-height: 1.6;
+      }
+      ul {
+        padding-left: 1.2rem;
+      }
+      footer {
+        text-align: center;
+        padding: 2rem;
+        color: #64748b;
+      }
+      a {
+        color: #4338ca;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Companion Wellness Privacy Policy</h1>
+      <p>Last updated: <span id="updated-date"></span></p>
+    </header>
+    <main>
+      <section>
+        <h2>Introduction</h2>
+        <p>
+          Companion Wellness (“we”, “our”, “us”) is currently operating a private prototype that
+          explores how wearable data, lunar insights, and mindful routines can be combined. This
+          Privacy Policy explains how we collect, use, and safeguard information when you interact
+          with this prototype.
+        </p>
+        <p>
+          The prototype is not a public product. Participation is by invite only. We are committed
+          to transparent practices and respecting your privacy.
+        </p>
+      </section>
+
+      <section>
+        <h2>Information We Collect</h2>
+        <ul>
+          <li>
+            <strong>Wearable and health data:</strong> With your permission, we may ingest sleep
+            metrics, readiness scores, heart rate variability, activity logs, or similar data from
+            services like Oura or Apple Health.
+          </li>
+          <li>
+            <strong>Lunar and calendar data:</strong> We fetch public lunar phase data relevant to
+            your timezone and may store your calendar events when you opt in.
+          </li>
+          <li>
+            <strong>Self-reported entries:</strong> Journals, microdosing logs, and wellness tags
+            you submit manually are stored so you can review trends.
+          </li>
+          <li>
+            <strong>Technical data:</strong> Limited logs (such as API request timestamps or error
+            details) may be captured to debug the prototype.
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>How We Use Information</h2>
+        <ul>
+          <li>To render dashboards, trackers, and insights within the prototype.</li>
+          <li>To evaluate and iterate on wellness suggestions and product direction.</li>
+          <li>To respond to support requests or questions you submit.</li>
+          <li>To maintain security and monitor system performance.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Data Sharing</h2>
+        <p>
+          We do not sell or share your personal data with advertisers. Access is limited to the
+          small prototype team and trusted processors (e.g., hosting providers) that help us run
+          the service. We require those processors to safeguard data appropriately.
+        </p>
+      </section>
+
+      <section>
+        <h2>Data Retention</h2>
+        <p>
+          Prototype data is retained only as long as necessary for evaluation purposes. You can
+          request deletion of your records at any time by contacting us. When the prototype
+          concludes, all personal data will be securely deleted or anonymised.
+        </p>
+      </section>
+
+      <section>
+        <h2>Your Rights</h2>
+        <ul>
+          <li>Request access to the data we hold about you.</li>
+          <li>Ask for corrections or updates to inaccurate information.</li>
+          <li>Request that we delete your data (“right to be forgotten”).</li>
+          <li>Withdraw consent for optional integrations at any time.</li>
+        </ul>
+        <p>
+          Submit requests to
+          <a href="mailto:privacy@companionwellness.dev">privacy@companionwellness.dev</a> and we
+          will respond promptly.
+        </p>
+      </section>
+
+      <section>
+        <h2>Security</h2>
+        <p>
+          We use industry-standard security practices, including encryption in transit, restricted
+          access controls, and secure credential storage. As the prototype evolves, we will continue
+          strengthening safeguards.
+        </p>
+      </section>
+
+      <section>
+        <h2>Changes to This Policy</h2>
+        <p>
+          We may update this Privacy Policy as the prototype progresses. Material updates will be
+          communicated to participants via email or in-app notices.
+        </p>
+      </section>
+
+      <section>
+        <h2>Contact</h2>
+        <p>
+          For privacy questions or to exercise your rights, reach us at
+          <a href="mailto:privacy@companionwellness.dev">privacy@companionwellness.dev</a>.
+        </p>
+      </section>
+    </main>
+    <footer>
+      &copy; <span id="year"></span> Companion Wellness. All rights reserved.
+    </footer>
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+      document.getElementById('updated-date').textContent = new Date()
+        .toISOString()
+        .slice(0, 10);
+    </script>
+  </body>
+</html>
